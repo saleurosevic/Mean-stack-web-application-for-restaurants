@@ -1,0 +1,1300 @@
+
+<h2>Dobrodosli!</h2>
+<br/>
+Ukoliko zelite da promenite vasu lozinku <a routerLink="/promenalozinke">pritisnite ovde.</a>
+<br/>
+<br/>
+<button (click)="odjava()">Odjavi se</button>
+<br/>
+<br/>
+
+<nav>
+    <ul clas="nav" class="wrapper">
+        
+        <li>Podaci o preduzecu
+            <ul class="nav">
+                <li class="nav-item" *ngFor="let m of menuLists">
+                    <a class="nav-link" (click)="openMenuList(m)">{{m}}</a>
+                </li>
+            </ul>
+        </li>
+
+        <li>Narucioci 
+            <ul class="nav">
+                <li class="nav-item" *ngFor="let n of naruciociopcije">
+                    <a class="nav-link" (click)="openNaruciociList(n)">{{n}}</a>
+                </li>
+            </ul>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" (click)="robeiusluge()">Robe i usluge</a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" (click)="rasporedartikala()">Raspored artikala</a>
+        </li>
+
+        <li class="nav-item" *ngIf="ugobjekat === true">
+            <a class="nav-link" (click)="rasporedstolova()">Raspored stolova</a>
+        </li>
+        
+        <li class="nav-item" *ngIf="mojUser.kategorijapreduzeca === 'prodavnica'">
+            <a class="nav-link" (click)="izdavanjeracuna()">Izdavanje racuna</a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" (click)="pregledizvestaja()">Pregled izvestaja</a>
+        </li>
+
+
+    </ul>
+</nav>
+<br/>
+<br/>
+
+<ng-container *ngIf="pregledizves === true">
+    Pregled izvestaja
+    Izaberi datum: <input type="date" title="mesec(recima) dan, godina" name="datumizvestaja" [(ngModel)]="datumizvestajadate">
+    <br/>
+    <button (click)="prikazizvestaja()">Prikazi</button>
+    <br/>
+    <ng-container *ngIf="izvestajbool===true">
+        Ukupan iznos: {{izvestajukupno}}
+        <br/>
+        Pdv: {{izvestajpdv}}
+        <br/>
+        {{messageizvestaj}}
+    </ng-container>
+</ng-container>
+
+
+<ng-container *ngIf="izdavanjerac === true">
+    <h2>Izdavanje racuna</h2>
+    <table>
+        <tr>
+            <th>Naziv magacina</th>
+            <th>Podaci o artiklu(prodajna cena, sifra, kolicina)</th>
+        </tr>
+        <tr *ngFor="let m of mojimagacini">
+            <td>{{m.naziv}}</td>
+            <td>
+                <ul *ngFor="let a of m.artiklimagacin">
+                    <td>{{a.prodajnacena}}</td>
+                    <td>{{a.sifraartikla}}</td>
+                    <td><input type="number" title="Unesite kolicinu koju prodajete" [(ngModel)]="kolicinaartikla"></td>
+                    <td><button (click)="dodajartikaluracun(a)">Dodaj artikal</button></td>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                Izaberi nacin placanja: <input type="text" title="gotovina/cek/kartica/virman" [(ngModel)]="nacinplacanja">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <button (click)="zakljuciracun()">Zakljuci racun</button>
+            </td>
+        </tr>
+    </table>
+    {{message}}
+
+    <ng-container *ngIf="nacinplacanja==='gotovina' && placanje === true">
+
+        Kupac je dao: <input type="number" name="kupacdao" [(ngModel)]="kupacdao">
+        <br/>
+        Broj licne karte kupca je: <input type="text" name="brojlkkupca" [(ngModel)]="brojlkkupca">
+        <br/>
+        <button (click)="izracunajkusur()">Potvrdi</button>
+        <br/>
+        {{messagekusur}}
+        <p *ngIf="messagekusur === ''">Kusur je: {{kusur}}</p>
+
+    </ng-container>
+
+    <ng-container *ngIf="nacinplacanja==='cek' && placanje === true">
+
+        Ime i prezime kupca je: <input type="text" name="imeprezimecek" [(ngModel)]="imeprezimecek">
+        <br/>
+        Broj licne karte kupca je: <input type="text" name="brojlkkupca2" [(ngModel)]="brojlkkupcaobavezno">
+        <br/>
+        <button (click)="placanjecekom()">Potvrdi</button>
+        <br/>
+        {{messagecek}}
+    </ng-container>
+
+    <ng-container *ngIf="nacinplacanja==='kartica' && placanje === true">
+        Broj licne karte kupca je: <input type="text" name="brojlkkupca2" [(ngModel)]="brojlkkupcaobavezno">
+        <br/>
+        Broj slip racuna je: <input type="text" name="slipracun" [(ngModel)]="slipracun">
+        <br/>
+        <button (click)="placanjekarticom()">Potvrdi</button>
+        <br/>
+        {{messagekartica}}
+    </ng-container>
+
+    <ng-container *ngIf="nacinplacanja==='virman' && placanje === true">
+        Unesite korisnicko ime narucioca: <input type="text" name="usernamenarucioca" [(ngModel)]="usernamenarucioca">
+        <br/>
+        <button (click)="placanjevirmanom()">Potvrdi</button>
+        <br/>
+        {{messagevirman}}
+    </ng-container>
+</ng-container>
+
+
+
+<ng-container *ngIf="rasporedst === true">
+    <h2>Raspored stolova</h2>
+
+    <nav>
+        <ul class = nav>
+            <li class="nav-item" *ngIf="imasala ===true">
+                <a class="nav-link" (click)="salaraspored()">Sala</a>
+            </li>
+
+            <li class="nav-item" *ngIf="imabasta === true">
+                <a class="nav-link" (click)="bastaraspored()">Basta</a>
+            </li>
+
+            <li class="nav-item" *ngIf="imaterasa === true">
+                <a class="nav-link" (click)="terasaraspored()">Terasa</a>
+            </li>
+
+            <li class="nav-item" *ngIf="ugobjekat === true">
+                <a class="nav-link" (click)="noviobjekat()">Unos novog objekta</a>
+            </li>
+        </ul>
+    </nav>
+    <br>
+
+    <ng-container *ngIf="unosnovogobjekta === true">
+        <table>
+            <tr>
+                <td>Koji objekat zelite da dodate:</td>
+                <input type="text" name="objekat" [(ngModel)]="objekat" title="terasa/sala/basta"> 
+            </tr>
+            <tr>
+               <td colspan="2">
+                <button (click)="unesinoviobjekat()">Unesi</button>
+               </td> 
+            </tr>
+        </table>
+        {{message}}
+    </ng-container>
+
+    <ng-container *ngIf="salarasp === true">
+        <table>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square2">5</div></td>
+                <td><div class="square2"><div *ngIf="nizid[5] === 1">ZAUZET</div></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2">6<div *ngIf="nizid[6] === 1">ZAUZET</div></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circlegorelevo">7<div *ngIf="nizid[7] === 1">ZAUZET</div></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circlegoredesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2">8</div></td>
+                <td><div class="square2"><div *ngIf="nizid[8] === 1">ZAUZET</div></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circledolelevo"></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circledoledesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square2">9</div></td>
+                <td><div class="square2"><div *ngIf="nizid[9] === 1">ZAUZET</div></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circlegorelevo">10<div *ngIf="nizid[10] === 1">ZAUZET</div></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circlegoredesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circledolelevo"></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circledoledesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2">11</div></td>
+                <td><div class="square2"><div *ngIf="nizid[11] === 1">ZAUZET</div></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+        </table>
+
+    </ng-container>
+
+    <ng-container *ngIf="terasarasp === true">
+        <table>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circlegorelevo">1<div *ngIf="nizid[1] === 1">ZAUZET</div></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circlegoredesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circlegorelevo">2<div *ngIf="nizid[2] === 1">ZAUZET</div></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circlegoredesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circlegorelevo">3<div *ngIf="nizid[3] === 1">ZAUZET</div></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circlegoredesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2">4<div *ngIf="nizid[4] === 1">ZAUZET</div></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circledolelevo"></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circledoledesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circledolelevo"></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circledoledesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td>
+                    <div class="square">
+                        <div class="circledolelevo"></div>
+                    </div>
+                </td>
+                <td>
+                    <div class="square">
+                        <div class="circledoledesno"></div>
+                    </div>
+                </td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square2"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+            <tr>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+                <td><div class="square"></div></td>
+            </tr>
+        </table>
+
+    </ng-container>
+
+    <ng-container *ngIf="bastarasp === true">
+    <table>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td>
+                <div class="square">
+                    <div class="circlegorelevo">12<div *ngIf="nizid[12] === 1">ZAUZET</div></div>
+                </div>
+            </td>
+
+            <td>
+                <div class="square">
+                    <div class="circlegoredesno"></div>
+                </div>
+            </td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td><div class="square2">13<div *ngIf="nizid[13] === 1">ZAUZET</div></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+
+            <td><div class="square2">14<div *ngIf="nizid[14] === 1">ZAUZET</div></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td>
+                <div class="square">
+                    <div class="circledolelevo"></div>
+                </div>
+            </td>
+            <td>
+                <div class="square">
+                    <div class="circledoledesno"></div>
+                </div>
+            </td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td><div class="square2"></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+
+            <td><div class="square2"></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td><div class="square2">15<div *ngIf="nizid[15] === 1">ZAUZET</div></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+
+            <td><div class="square2">16<div *ngIf="nizid[16] === 1">ZAUZET</div></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td><div class="square2"></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+
+            <td><div class="square2"></div></td>
+            <td><div class="square2"></div></td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+            <td>
+                <div class="square">
+                    <div class="circlegorelevo">17<div *ngIf="nizid[17] === 1">ZAUZET</div></div>
+                </div>
+            </td>
+
+            <td>
+                <div class="square">
+                    <div class="circlegoredesno"></div>
+                </div>
+            </td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr>
+        <tr>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+
+             <td>
+                <div class="square">
+                    <div class="circledolelevo"></div>
+                </div>
+            </td>
+
+             <td>
+                <div class="square">
+                    <div class="circledoledesno"></div>
+                </div>
+            </td>
+
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+            <td><div class="square"></div></td>
+        </tr> 
+    </table>
+    </ng-container>
+
+
+    <br/>
+    <br/>
+    <button (click)="zapocniracunub()">Zapocni racun</button>
+    <br/>
+    <ng-container *ngIf="noviracunkreiran === true">
+        Unesi id stola: <input type="number" name="idstola" [(ngModel)]="idstola">
+        <table>
+            <tr>
+                <th>Naziv magacina</th>
+                <th>Podaci o artiklu(prodajna cena, sifra, kolicina)</th>
+            </tr>
+            <tr *ngFor="let m of mojimagacini">
+                <td>{{m.naziv}}</td>
+                <td>
+                    <ul *ngFor="let a of m.artiklimagacin">
+                        <td>{{a.prodajnacena}}</td>
+                        <td>{{a.sifraartikla}}</td>
+                        <td><input type="number" title="Unesite kolicinu koju prodajete" [(ngModel)]="kolicinaartikla"></td>
+                        <td><button (click)="dodajartikaluracunub(a)">Dodaj artikal</button></td>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    Izaberi nacin placanja: <input type="text" title="gotovina/cek/kartica/virman" [(ngModel)]="nacinplacanja">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button (click)="zakljuciracunub()">Zakljuci racun</button>
+                </td>
+            </tr>
+        </table>
+        {{message}}
+        <ng-container *ngIf="nacinplacanja==='gotovina' && placanje === true">
+
+            Kupac je dao: <input type="number" name="kupacdao" [(ngModel)]="kupacdao">
+            <br/>
+            Broj licne karte kupca je: <input type="text" name="brojlkkupca" [(ngModel)]="brojlkkupca">
+            <br/>
+            <button (click)="izracunajkusurub()">Potvrdi</button>
+            <br/>
+            {{messagekusur}}
+            <p *ngIf="messagekusur === ''">Kusur je: {{kusur}}</p>
+    
+        </ng-container>
+    
+        <ng-container *ngIf="nacinplacanja==='cek' && placanje === true">
+    
+            Ime i prezime kupca je: <input type="text" name="imeprezimecek" [(ngModel)]="imeprezimecek">
+            <br/>
+            Broj licne karte kupca je: <input type="text" name="brojlkkupca2" [(ngModel)]="brojlkkupcaobavezno">
+            <br/>
+            <button (click)="placanjecekomub()">Potvrdi</button>
+            <br/>
+            {{messagecek}}
+        </ng-container>
+    
+        <ng-container *ngIf="nacinplacanja==='kartica' && placanje === true">
+            Broj licne karte kupca je: <input type="text" name="brojlkkupca2" [(ngModel)]="brojlkkupcaobavezno">
+            <br/>
+            Broj slip racuna je: <input type="text" name="slipracun" [(ngModel)]="slipracun">
+            <br/>
+            <button (click)="placanjekarticomub()">Potvrdi</button>
+            <br/>
+            {{messagekartica}}
+        </ng-container>
+    
+        <ng-container *ngIf="nacinplacanja==='virman' && placanje === true">
+            Unesite korisnicko ime narucioca: <input type="text" name="usernamenarucioca" [(ngModel)]="usernamenarucioca">
+            <br/>
+            <button (click)="placanjevirmanomub()">Potvrdi</button>
+            <br/>
+            {{messagevirman}}
+        </ng-container>
+
+
+    </ng-container>
+
+
+
+</ng-container>
+
+
+<ng-container *ngIf="rasporedar===true">
+    <h2>Raspored artikala</h2>
+
+    <table>
+        <tr>
+            <td>Kreiraj kategoriju:</td>
+            <input type="text" name="kategorija" [(ngModel)]="kategorija">
+        </tr>
+        <tr colspan="2"> <!--da ovaj podatak prosirimo na dve kolone-->
+            <button (click)="kreirajkategoriju()">Kreiraj</button>
+        </tr>
+    </table>
+
+
+    <ng-container *ngIf="kreirajkat === true">
+        Kategorija je: {{kategorija}}
+        <br/>
+        <!-- SEARCH -->
+        <input type="text" name="search" [(ngModel)]="searchparam" >
+        <button (click)="searchartikli()">Search</button>
+
+        <table *ngIf="searchbool === false">
+            <tr>
+                <th>sifra artikla</th>
+                <th>naziv artikla</th>
+                <th>proizvodjac</th>
+                <th>akcija</th> 
+            </tr>
+
+            <tr *ngFor="let a of artiklibazakat">
+                <td>{{a[0].sifraartikla}}</td>
+                <td>{{a[0].nazivartikla}}</td>
+                <td>{{a[0].proizvodjac}}</td>
+                <td>
+                    <button (click)="dodajukategoriju(a[0].sifraartikla)">Dodaj</button>
+                </td>
+            </tr>
+        </table>
+
+        <table *ngIf="searchbool === true">
+            <tr>
+                <th>sifra artikla</th>
+                <th>naziv artikla</th>
+                <th>proizvodjac</th>
+                <th>akcija</th> 
+            </tr>
+
+            <tr *ngFor="let a of pretrazeniartikli">
+                <td>{{a.sifraartikla}}</td>
+                <td>{{a.nazivartikla}}</td>
+                <td>{{a.proizvodjac}}</td>
+                <td>
+                    <button (click)="dodajukategoriju(a.sifraartikla)">Dodaj</button>
+                </td>
+            </tr>
+        </table>
+        <span style="color:red"> {{message}} </span>
+
+    </ng-container>
+
+</ng-container>
+
+
+<ng-container *ngIf="robeusluge===true">
+    <h2>Robe i usluge</h2>
+    <br/>
+
+    
+
+    Ukupno artikala {{mojiartiklibaza.length}}
+    <hr/>
+    <table>
+        <tr>
+            <th>sifra artikla  </th>
+            <th>naziv artikla  </th>
+            <th>jedinica mere  </th>
+            <th>stopa poreza</th>
+            <th>proizvodjac  </th>
+        </tr>
+        
+        
+        <tr *ngFor="let a of artiklipagiancija">
+            <td>{{a.sifraartikla}}</td>
+            <td>{{a.nazivartikla}}</td>
+            <td>{{a.jedinicamere}}</td>
+            <td>{{a.stopaporeza}}</td>
+            <td>{{a.proizvodjac}}</td>
+        </tr>
+        
+        <tr>
+            <td colspan="5"><hr/></td>
+        </tr>
+        <tr>
+            <td>
+                <button *ngIf="broj > 1" (click)="prethodni()">Prethodni</button>
+            </td>
+            <td></td>
+            <td ><span style="color: blue;" > {{broj}} </span></td>
+            <td></td>
+            <td>
+
+                <button *ngIf="mojiartiklibaza.length/(10*broj) - ((mojiartiklibaza.length % (10*broj))/(10*broj)) > 0" (click)="sledeci()">Sledeci</button>
+            </td>
+        </tr>
+    </table>
+    <hr/>
+    
+    <br/>
+    <br/>
+
+
+    Ako zelite da unesete novi artikal pritisnite na dugme <button (click)="unos()">Unos artikla</button>
+    <ul *ngIf="unosartikla===true" class="nav">
+        <li class="nav-item">
+            <a class="nav-link" (click)="openopstipodaci()">Opsti podaci</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" (click)="opendopunskipodaci()">Dopunski podaci</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" (click)="openceneistanjerobe()">Cene i stanje robe</a>
+        </li>
+    </ul>
+    <hr/>
+    <br/>
+
+
+    <ng-container *ngIf="unosopsti===true">
+        Unos opstih podataka:
+        <table>
+            <tr>
+                <td>Unesite sifru artikla: </td>
+                <input type="text" [(ngModel)]="sifraartikla">
+            </tr>
+            <tr>
+                <td>Naziv artikla: </td>
+                <input type="text" [(ngModel)]="nazivartikla">
+            </tr>
+            <tr>
+                <td>Jedinica mere artikla: </td>
+                <input type="text" [(ngModel)]="jedinicamereartikla">
+            </tr>
+            <tr>
+                <td>Poreska stopa artikla: </td>
+                <input type="number" [(ngModel)]="poreskastopaartikla" title="opsta: 20%, posebna 10%">
+            </tr>
+            <tr>
+                <td>Proizvodjac artikla: </td>
+                <input type="text" [(ngModel)]="proizvodjacartikla">
+            </tr>
+            <tr *ngIf="mojUser.kategorijapreduzeca=== 'ugostiteljski objekat' ">
+                <td>Tip artikla: </td>
+                <input type="radio" id="tip1" name="age" value="hrana" [(ngModel)]="tipartikla">
+                <label for="tip1">hrana</label><br>
+                <input type="radio" id="tip2" name="tip" value="pice" [(ngModel)]="tipartikla">
+                <label for="tip2">pice</label><br>  
+                <input type="radio" id="tip3" name="tip" value="sirovina" [(ngModel)]="tipartikla">
+                <label for="tip3">sirovina</label><br><br>
+            </tr>
+            <tr colspan="2" *ngIf="mojUser.kategorijapreduzeca === 'prodavnica' "> <!--da ovaj podatak prosirimo na dve kolone-->
+                <button (click)="dodaj()">Dodaj artikal</button>
+            </tr>
+            <tr colspan="2" *ngIf="mojUser.kategorijapreduzeca === 'ugostiteljski objekat' "> <!--da ovaj podatak prosirimo na dve kolone-->
+                <button (click)="dodajub()">Dodaj artikal</button>
+            </tr>
+        </table>
+        {{message}}
+    </ng-container>
+
+
+    <ng-container *ngIf="unosdopunski===true">
+        UNOS DOPUNSKI
+    </ng-container>
+
+    <ng-container *ngIf="cisrobe===true">
+        <h2>Cena i stanje robe</h2>
+        <br/>
+        <table>
+            <tr>
+                <th>Naziv magacina</th>
+                <th>Tekuce stanje</th>
+                <th>Nabavna cena</th>
+                <th>Prodajna cena</th>
+                <th>Minimalna kolicina</th>
+                <th>Maksimalna kolicina</th>
+                <th>Sifra artikla</th>
+                
+            </tr>
+            <tr *ngFor="let m of mojimagacini">
+                <td>{{m.naziv}}</td>
+                <td>{{m.trenutnostanje}}</td>
+                <td>
+                    <ul *ngFor="let a of m.artiklimagacin">
+                        <td>{{a.nabavnacena}}</td>
+                    </ul>
+                </td>
+                <td>
+                    <ul *ngFor="let a of m.artiklimagacin">
+                        <td>{{a.prodajnacena}}</td>
+                    </ul>
+                </td>
+                <td>
+                    <ul *ngFor="let a of m.artiklimagacin">
+                        <td>{{a.minimalnakolicina}}</td>
+                    </ul>
+                </td>
+                <td>
+                    <ul *ngFor="let a of m.artiklimagacin">
+                        <td>{{a.maximalnakolicina}}</td>
+                    </ul>
+                </td>
+                <td>
+                    <ul *ngFor="let a of m.artiklimagacin">
+                        <td>{{a.sifraartikla}}      <img src="/assets/kokakola.jpg" width="20" height="20"></td>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+    </ng-container>
+
+</ng-container>
+
+<ng-container *ngIf="selectednarucioci === 'Novo preduzece' ">
+    <h2>Registracija novog preduzeca: </h2>
+    <table>
+        <tr>
+            <td>Ime i prezime:</td>
+            <input type="text" name="imeprezime" [(ngModel)]="imeprezime">
+        </tr>
+        <tr>
+            <td>Korisnicko ime:</td>
+            <input type="text" name="username" [(ngModel)]="username2">
+        </tr>
+        <tr>
+            <td>Lozinka</td>
+            <input type="text" name="password" [(ngModel)]="password">
+        </tr>
+        <tr>
+            <td>Potvrda lozinke:</td>
+            <input type="text" name="passwordcheck" [(ngModel)]="passwordcheck">
+        </tr>
+        <tr>
+            <td>Kontakt telefon:</td>
+            <input type="text" name="brojtelefona" [(ngModel)]="brojtelefona">
+        </tr>
+        <tr>
+            <td>Email:</td>
+            <input type="text" name="email" [(ngModel)]="email">
+        </tr>
+        <tr>
+            <td>Naziv preduzeca:</td>
+            <input type="text" name="naziv" [(ngModel)]="naziv">
+        </tr>
+        <tr>
+            <td>Adresa preduzeca:</td>
+            <input type="text" name="adresa" [(ngModel)]="adresa" title="Drzava, grad, postanski broj, ulica i broj">
+        </tr>
+        <tr>
+            <td>Poreski identifikacioni broj (PIB):</td>
+            <input type="number" name="pib" [(ngModel)]="pib" title="Mora da bude devetocifreni broj koji ne pocinje sa nulom">
+        </tr>
+        <tr>
+            <td>Maticni broj preduzeca:</td>
+            <input type="number" name="mbp" [(ngModel)]="mbp">
+        </tr>
+        <tr>
+            <td>Unesi logo firme: </td>
+            <input type="file" accept=".png, .jpg" (input)="fileChoosen($event)"> <!--(change)="onFileSelected($event)"-->
+        </tr>
+        <tr>
+            <td>Unesi broj dana za placanje: </td>
+            <input type="number" [(ngModel)]="brojdanazaplacanje">
+        </tr>
+        <tr>
+            <td>Unesi procenat rabata: </td>
+            <input type="number" [(ngModel)]="procenatrabata">
+        </tr>
+        <tr>
+           <td colspan="2">
+                <button (click)="register()">Registruj se</button>
+           </td> 
+        </tr>
+    </table>
+    {{message}}
+
+</ng-container>
+
+
+
+<ng-container *ngIf="selectednarucioci === 'Postoji vec preduzece' ">
+    <table>
+        <tr>
+            <td>Unesite pib preduzeca: </td>
+            <input type="number" [(ngModel)]="novipib">
+        </tr> 
+        <tr>
+            <td>Unesi broj dana za placanje: </td>
+            <input type="number" [(ngModel)]="brojdanazaplacanje">
+        </tr>
+        <tr>
+            <td>Unesi procenat rabata: </td>
+            <input type="number" [(ngModel)]="procenatrabata">
+        </tr> 
+        <tr>
+            <td colspan="2">
+                <button (click)="dodajnarucioca()">Dodaj narucioca</button>
+            </td>
+        </tr> 
+    </table>
+    {{message}}
+</ng-container>
+
+
+<ng-container *ngIf="selectedList === 'Opsti podaci' ">
+    <h2>Opsti podaci:</h2>
+    <br/>
+    <table>
+        <tr>
+            <td>Ime i prezime odgovornog lica: {{mojUser.imeprezime}}</td>
+        </tr>
+        <tr>
+            <td>Korisnicko ime: {{mojUser.username}}</td>
+        </tr>
+        <tr>
+            <td>Lozinka: {{mojUser.password}}</td>
+        </tr>
+        <tr>
+            <td>Kontakt telefon: {{mojUser.brojtelefona}}</td>
+        </tr>
+        <tr>
+            <td>Email: {{mojUser.email}}</td>
+        </tr>
+        <tr>
+            <td>Naziv preduzeca: {{mojUser.naziv}}</td>
+        </tr>
+        <tr>
+            <td>Adresa preduzeca: {{mojUser.adresa}}</td>
+        </tr>
+        <tr>
+            <td>PIB: {{mojUser.pib}}</td>
+        </tr>
+        <tr>
+            <td>Maticni broj preduzeca: {{mojUser.mbp}}</td>
+        </tr>
+        <tr>
+            <td>Status: {{mojUser.status}}</td>
+        </tr>
+    </table>    
+
+</ng-container>
+
+
+
+<ng-container *ngIf="selectedList === 'Ostale informacije' ">
+    <h2>Ostale informacije:</h2>
+    <br/>
+    <table>
+        <tr>
+            <td>Kategorija preduzeca: {{mojUser.kategorijapreduzeca}}</td>
+        </tr>
+        <tr *ngFor="let s of mojUser.sifradelatnosti">
+            <td>Sifra delatnosti: {{s}}</td>
+        </tr>
+        <tr *ngFor="let z of mojUser.ziroracuni">
+            <td>Broj ziro racuna: {{z.brojracuna}}, Banka: {{z.banka}}</td>
+        </tr>
+        <tr>
+            <td>Broj magacina: {{mojUser.brojmagacina}}</td>
+        </tr>
+        <tr *ngFor="let m of mojUser.magacini">
+            <td>Id magacina: {{m.id}}, Naziv: {{m.naziv}}</td>
+        </tr>
+        <tr>
+            <td>Broj kasa: {{mojUser.brojfiskalnihkasa}}</td>
+        </tr>
+        <tr *ngFor="let k of mojUser.kase">
+            <td>Lokacija: {{k.lokacija}}, Tip kase: {{k.tip}}</td>
+        </tr>
+    </table>
+</ng-container>
+
+
+
+
+

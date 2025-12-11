@@ -1,0 +1,963 @@
+[{
+  "_id": {
+    "$oid": "62cee5e73b86639d39d42155"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 3250,
+  "pdv": 650,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar4",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 4",
+      "tipartikla": "sok",
+      "nabavnacena": 100,
+      "prodajnacena": 150,
+      "minimalnakolicina": 80,
+      "maximalnakolicina": 100,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657726438832"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cee91e3b86639d39d42184"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2750,
+  "pdv": 550,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 5
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar4",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 4",
+      "tipartikla": "sok",
+      "nabavnacena": 100,
+      "prodajnacena": 150,
+      "minimalnakolicina": 80,
+      "maximalnakolicina": 100,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657727261861"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cee96f3b86639d39d4218f"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2750,
+  "pdv": 550,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 5
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar4",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 4",
+      "tipartikla": "sok",
+      "nabavnacena": 100,
+      "prodajnacena": 150,
+      "minimalnakolicina": 80,
+      "maximalnakolicina": 100,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657727342826"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cee9bd3b86639d39d42194"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 3000,
+  "pdv": 600,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 5
+    },
+    {
+      "sifraartikla": "ar2",
+      "nazivartikla": "ar2",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 2",
+      "tipartikla": "mleko",
+      "nabavnacena": 300,
+      "prodajnacena": 350,
+      "minimalnakolicina": 55,
+      "maximalnakolicina": 65,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657727417462"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ceeb033b86639d39d421af"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657727736221"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ceeb493b86639d39d421b8"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657727813953"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ceee423b86639d39d421c1"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657728574495"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ceee9e3b86639d39d421ca"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657728666809"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ceeef83b86639d39d421db"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657728756976"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ceefd43b86639d39d421dd"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657728756976"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cef269f9e40161f6fcf4f4"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 1250,
+  "pdv": 250,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657729637886"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cef289f9e40161f6fcf4fc"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657729669851"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cef2d5f9e40161f6fcf505"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 1750,
+  "pdv": 350,
+  "artikli": [
+    {
+      "sifraartikla": "ar2",
+      "nazivartikla": "ar2",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 2",
+      "tipartikla": "mleko",
+      "nabavnacena": 300,
+      "prodajnacena": 350,
+      "minimalnakolicina": 55,
+      "maximalnakolicina": 65,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657729745121"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cef37cf9e40161f6fcf512"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 1750,
+  "pdv": 350,
+  "artikli": [
+    {
+      "sifraartikla": "ar2",
+      "nazivartikla": "ar2",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 2",
+      "tipartikla": "mleko",
+      "nabavnacena": 300,
+      "prodajnacena": 350,
+      "minimalnakolicina": 55,
+      "maximalnakolicina": 65,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657729912713"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf0645f9e40161f6fcf518"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657734721876"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf0f034d7f1a0f66c7ca65"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657736958412"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf11f34d7f1a0f66c7ca6e"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657737709923"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf12574d7f1a0f66c7ca74"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 3500,
+  "pdv": 700,
+  "artikli": [
+    {
+      "sifraartikla": "ar2",
+      "nazivartikla": "ar2",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 2",
+      "tipartikla": "mleko",
+      "nabavnacena": 300,
+      "prodajnacena": 350,
+      "minimalnakolicina": 55,
+      "maximalnakolicina": 65,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657737812461"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf14b34d7f1a0f66c7ca86"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 1800,
+  "pdv": 180,
+  "artikli": [
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar3",
+      "jedinicamere": "gram",
+      "stopaporeza": 10,
+      "proizvodjac": "proizvodjac 3",
+      "tipartikla": "secer",
+      "nabavnacena": 100,
+      "prodajnacena": 120,
+      "minimalnakolicina": 40,
+      "maximalnakolicina": 60,
+      "kolicina": 15
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657738415830"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf14fa1e2d3ccaee0f2de7"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 1800,
+  "pdv": 180,
+  "artikli": [
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar3",
+      "jedinicamere": "gram",
+      "stopaporeza": 10,
+      "proizvodjac": "proizvodjac 3",
+      "tipartikla": "secer",
+      "nabavnacena": 100,
+      "prodajnacena": 120,
+      "minimalnakolicina": 40,
+      "maximalnakolicina": 60,
+      "kolicina": 15
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657738487459"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf2b061e2d3ccaee0f2df9"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 1750,
+  "pdv": 350,
+  "artikli": [
+    {
+      "sifraartikla": "ar2",
+      "nazivartikla": "ar2",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 2",
+      "tipartikla": "mleko",
+      "nabavnacena": 300,
+      "prodajnacena": 350,
+      "minimalnakolicina": 55,
+      "maximalnakolicina": 65,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657744130119"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3b221e2d3ccaee0f2e4a"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 4250,
+  "pdv": 850,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    },
+    {
+      "sifraartikla": "ar2",
+      "nazivartikla": "ar2",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 2",
+      "tipartikla": "mleko",
+      "nabavnacena": 300,
+      "prodajnacena": 350,
+      "minimalnakolicina": 55,
+      "maximalnakolicina": 65,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657748247398"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3cd11e2d3ccaee0f2e55"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 1200,
+  "pdv": 120,
+  "artikli": [
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar3",
+      "jedinicamere": "gram",
+      "stopaporeza": 10,
+      "proizvodjac": "proizvodjac 3",
+      "tipartikla": "secer",
+      "nabavnacena": 100,
+      "prodajnacena": 120,
+      "minimalnakolicina": 40,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657748685078"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3d3e1e2d3ccaee0f2e5a"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 3700,
+  "pdv": 620,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar3",
+      "jedinicamere": "gram",
+      "stopaporeza": 10,
+      "proizvodjac": "proizvodjac 3",
+      "tipartikla": "secer",
+      "nabavnacena": 100,
+      "prodajnacena": 120,
+      "minimalnakolicina": 40,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657748792143"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3de51e2d3ccaee0f2e60"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657748962160"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3e2e1e2d3ccaee0f2e69"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657749032278"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3e7f1e2d3ccaee0f2e71"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 4000,
+  "pdv": 800,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar4",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 4",
+      "tipartikla": "sok",
+      "nabavnacena": 100,
+      "prodajnacena": 150,
+      "minimalnakolicina": 80,
+      "maximalnakolicina": 100,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657749115109"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3f2d1e2d3ccaee0f2e7b"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 3250,
+  "pdv": 650,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar4",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 4",
+      "tipartikla": "sok",
+      "nabavnacena": 100,
+      "prodajnacena": 150,
+      "minimalnakolicina": 80,
+      "maximalnakolicina": 100,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657749286176"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf3f5a1e2d3ccaee0f2e7e"
+  },
+  "nazivpreduzeca": "kes",
+  "iznos": 1250,
+  "pdv": 250,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    },
+    {
+      "sifraartikla": "ar3",
+      "nazivartikla": "ar4",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 4",
+      "tipartikla": "sok",
+      "nabavnacena": 100,
+      "prodajnacena": 150,
+      "minimalnakolicina": 80,
+      "maximalnakolicina": 100,
+      "kolicina": 5
+    },
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 5
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657749321563"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf5df85561f2a57f2838f8"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657757172305"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf5e315d7a46479cc2101d"
+  },
+  "nazivpreduzeca": "koka kola",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657757227191"
+  },
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62d0071d6652f8baa45368e1"
+  },
+  "nazivpreduzeca": "clin",
+  "iznos": 2500,
+  "pdv": 500,
+  "artikli": [
+    {
+      "sifraartikla": "ar1",
+      "nazivartikla": "ar1",
+      "jedinicamere": "gram",
+      "stopaporeza": 20,
+      "proizvodjac": "proizvodjac 1",
+      "tipartikla": "cokolada",
+      "nabavnacena": 200,
+      "prodajnacena": 250,
+      "minimalnakolicina": 50,
+      "maximalnakolicina": 60,
+      "kolicina": 10
+    }
+  ],
+  "datum": {
+    "$numberLong": "1657800472803"
+  },
+  "__v": 0
+}]

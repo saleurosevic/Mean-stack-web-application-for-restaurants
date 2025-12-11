@@ -1,0 +1,25 @@
+<table>
+    <tr>
+        <td>Stara lozinka:</td>
+        <input type="text" name="oldpassword" [(ngModel)]="oldpassword">
+    </tr>
+    <tr>
+        <!-- pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}" -->
+        <td>Nova lozinka:</td>
+        <input type="text" pattern="(?=.*\d)(?=.*[A-Z]).{8,12}" #name="ngModel" name="newpassword" class="input" [(ngModel)]="newpassword">
+    </tr>
+    <tr>
+        <td>Potvrda lozinke:</td>
+        <input type="password" name="newpasswordcheck" [(ngModel)]="newpasswordcheck">
+    </tr>
+    <tr>
+        <td colspan="2">
+            <button (click)="promeni()">Promeni</button>
+        </td>
+    </tr>
+</table>
+
+<p style="color: red">{{message}}</p>
+<div div *ngIf="name.errors?.pattern" style="color: red">
+    Los format lozinke
+</div>

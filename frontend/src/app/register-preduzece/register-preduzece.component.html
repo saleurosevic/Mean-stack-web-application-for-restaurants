@@ -1,0 +1,53 @@
+<p>Registracija preduzeca</p>
+<table>
+    <tr>
+        <td>Ime i prezime:</td>
+        <input type="text" name="imeprezime" [(ngModel)]="imeprezime">
+    </tr>
+    <tr>
+        <td>Korisnicko ime:</td>
+        <input type="text" name="username" [(ngModel)]="username">
+    </tr>
+    <tr>
+        <td>Lozinka</td>
+        <input type="text" name="password" [(ngModel)]="password">
+    </tr>
+    <tr>
+        <td>Potvrda lozinke:</td>
+        <input type="text" name="passwordcheck" [(ngModel)]="passwordcheck">
+    </tr>
+    <tr>
+        <td>Kontakt telefon:</td>
+        <input type="text" name="brojtelefona" [(ngModel)]="brojtelefona">
+    </tr>
+    <tr>
+        <td>Email:</td>
+        <input type="text" name="email" [(ngModel)]="email">
+    </tr>
+    <tr>
+        <td>Naziv preduzeca:</td>
+        <input type="text" name="naziv" [(ngModel)]="naziv">
+    </tr>
+    <tr>
+        <td>Adresa preduzeca:</td>
+        <input type="text" name="adresa" [(ngModel)]="adresa" title="Drzava, grad, postanski broj, ulica i broj">
+    </tr>
+    <tr>
+        <td>Poreski identifikacioni broj (PIB):</td>
+        <input type="number" name="pib" [(ngModel)]="pib" title="Mora da bude devetocifreni broj koji ne pocinje sa nulom">
+    </tr>
+    <tr>
+        <td>Maticni broj preduzeca:</td>
+        <input type="number" name="mbp" [(ngModel)]="mbp">
+    </tr>
+    <tr>
+        <td>Unesi logo firme: </td>
+        <input type="file" accept=".png, .jpg" (input)="fileChoosen($event)"> <!--(change)="onFileSelected($event)"-->
+    </tr>
+    <tr>
+       <td colspan="2">
+            <button (click)="register()">Registruj se</button>
+       </td> 
+    </tr>
+</table>
+{{message}}

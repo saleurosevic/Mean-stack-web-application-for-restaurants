@@ -1,0 +1,95 @@
+KUPAC
+<br/>
+Pritisni ovde ako zelis da <a routerLink="/promenalozinke">promenis lozinku</a>
+<br/>
+<input type="text" name="search" [(ngModel)]="searchparam">
+<br/>
+<button (click)="search()">Search</button>
+<br/>
+<table *ngIf="searchbool === false">
+    <tr>
+        <th>naziv preduzeca</th>
+        <th>naziv artikla</th>
+        <th>prodajna cena</th>
+        <th>lokacija</th>
+    </tr>
+    <tr *ngFor="let i of allUsers">
+        <td>{{i.naziv}}</td>
+        <td>
+            <ul *ngFor="let a of i.artikli">
+                <td>{{a[0].nazivartikla}}</td>
+            </ul>
+        </td>
+        <td>
+            <ul *ngFor="let a of i.artikli">
+                <td>{{a[0].prodajnacena}}</td>
+            </ul>
+        </td>
+        <td>
+            <ul *ngFor="let a of i.artikli">
+                <td>{{a[0].magacin}}</td>
+            </ul>
+        </td>
+    </tr>
+</table>
+<table *ngIf="searchbool === true">
+    <tr>
+        <th>naziv preduzeca</th>
+        <th>naziv artikla</th>
+        <th>prodajna cena</th>
+        <th>lokacija</th>
+    </tr>
+    <tr>
+        <td>{{mojnaziv}}</td>
+        <td>{{searchartikli.nazivartikla}}</td>
+        <td>{{searchartikli.prodajnacena}}</td>
+        <td>{{searchartikli.magacin}}</td>
+    </tr>
+</table>
+<br/>
+<button (click)="odjava()">Odjavi se</button>
+<br/>
+<br/>
+<button (click)="prikaziracune()">Prikazi svoje racune</button>
+
+
+<ng-container *ngIf="prikazracuna===true">
+<table>
+    <tr>
+        <th>Naziv preduzeca</th>
+        <th>Iznos racuna</th>
+        <th></th>
+    </tr>
+    <tr *ngFor="let r of mojiRacuni">
+        <td>{{r.nazivpreduzeca}}</td>
+        <td>{{r.iznos}}</td>
+        <td><button (click)="detaljiracuna(r)">Detalji</button></td>
+    </tr>
+</table>
+</ng-container>
+
+<ng-container *ngIf="detracuna === true">
+    <table>
+        <tr>
+            <th>Datum izdavanja</th>
+            <th>Artikli</th>
+        </tr>
+        <tr>
+            <td>{{racundetalji.datum | date}}</td>
+            <td>
+                <ul *ngFor="let a of artiklidetalji">
+                    <td>{{a.nazivartikla}}</td>
+                    <td>{{a.proizvodjac}}</td>
+                    <td>{{a.kolicina}}</td>
+                </ul>
+            </td>
+        </tr>
+    </table>
+</ng-container>
+
+
+<!-- <td>
+    <ul *ngFor="let a of m.artiklimagacin">
+        <td>{{a.nabavnacena}}</td>
+    </ul>
+</td> -->

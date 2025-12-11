@@ -1,0 +1,49 @@
+<p>Molim vas unesite sledece informacije: </p>
+<table>
+    <tr>
+        <td>Kategorija preduzeca</td>
+        <input type="text" name="kategorija" title="prodavnica/ugostiteljski objekat" [(ngModel)]="kategorijapreduzeca">
+    </tr>
+    <tr>
+        <td>Sifra delatnosti</td>
+        <select multiple [(ngModel)]="sifradelatnosti">
+            <option *ngFor="let n of sveSifre" value="{{n}}">{{n}}</option>
+        </select>
+    </tr>
+    <tr>
+        <td>Pdv:</td>
+        <input type="checkbox" name="pdv" [(ngModel)]="pdv">
+    </tr>
+    <tr>
+        <td>Broj racuna i banka:</td>
+        <textarea name="brojracuna" [(ngModel)]="ziroracunisvi" title="Unosite broj racuna i banku u jednom redu odvojene zarezom i svaki naredni racun u novom redu"></textarea>
+
+    </tr>
+    <!-- kako da unesem vise ovih textova -->
+    <tr>
+        <td>Broj magacina:</td>
+        <input type="number" name="brojmagacina" [(ngModel)]="brojmagacina">
+    </tr>
+    <tr>
+        <td>Magacini:</td>
+        <textarea name="magacini" [(ngModel)]="magacinisvi" title="Unosite id i naziv u jednom redu odvojene zarezom, svaki naredni u novom redu"></textarea>
+    </tr>
+    <tr>
+        <td>Broj kasa:</td>
+        <input type="number" name="brojkasa" [(ngModel)]="brojfiskalnihkasa">
+    </tr>
+    <tr>
+        <td>Lokacija objekta</td>
+        <textarea name="lokacije" [(ngModel)]="lokacijesve" title="Ukoliko ima vise lokacija unosite ih u odvojenim redovima, ako moze po redosledu kasa u narednoj padajucoj listi"></textarea>
+    </tr>
+    <tr>
+        <td>Tip kase</td>
+        <select multiple [(ngModel)]="tipovikase">
+            <option *ngFor="let n of svitipovikase" value="{{n}}">{{n}}</option>
+        </select>
+    </tr>
+    <tr>
+        <button (click)="prijavi()">Prijavi</button>
+    </tr>
+</table>
+{{message}}

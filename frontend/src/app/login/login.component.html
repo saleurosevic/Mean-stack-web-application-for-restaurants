@@ -1,0 +1,49 @@
+<table>
+    <tr>
+        <td>Korisnicko ime:</td>
+        <td>
+            <!--da bi uopste mogli ovako nesto da radimo sa formama mormo dodati u app.module->FormsModule-->
+            <input type="text" name="username" [(ngModel)]="username">
+        </td>
+    </tr>
+    <tr>
+        <td>Lozinka:</td>
+        <td>
+            <input type="password" name="password" [(ngModel)]="password">
+        </td>
+    </tr>
+    <tr colspan="2"> <!--da ovaj podatak prosirimo na dve kolone-->
+        <button (click)="login()">Prijavi se</button>
+    </tr>
+</table>
+<p style="color:crimson">{{message}}</p>
+Pritisni ovde da se <a routerLink="/registerpreduzece">registrujes</a> kao preduzece ako nemas nalog.
+<br/>
+<hr/>
+
+<!-- OVDE PRIKAZI LISTU ARTIKALA PO RACUNIMA -->
+<h2>Poslednjih pet racuna:</h2>
+<br/>
+<table>
+    <tr>
+        <th>Naziv preduzeca</th>
+        <th>Iznos</th>
+        <th>Pdv</th>
+        <th>Naziv stavke i kolicina</th>
+        <th>Datum</th>
+    </tr>
+    <tr *ngFor="let r of petRacuna">
+        <td>{{r.nazivpreduzeca}}</td>
+        <td>{{r.iznos}}</td>
+        <td>{{r.pdv}}</td>
+        <td>
+            <ul *ngFor="let s of r.artikli">
+                <li>{{s.nazivartikla}}</li>
+                <li>{{s.kolicina}}</li>
+            </ul>
+        </td>
+        <td>{{r.datum | date}}</td>
+    </tr>
+</table>
+
+<router-outlet></router-outlet>

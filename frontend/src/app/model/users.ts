@@ -1,0 +1,40 @@
+import { Form } from "@angular/forms";
+import { Artikal } from "./artikal";
+import { Kasa } from "./kasa";
+import { Magacin } from "./magacin";
+import { Racuni } from "./racuni";
+import { ZiroRacun } from "./ziroracun";
+
+export class User {
+    username : string;
+    password : string;
+    tip : string;
+    imeprezime : string;
+    brojtelefona: string;
+    email : string;
+    naziv : string;
+    adresa : string;
+    pib : number;
+    mbp : number;
+    proveren: boolean;
+    status: string;
+    //fd: FormData;
+    kategorijapreduzeca : string;
+    sifradelatnosti : Array<string>;
+    pdv : boolean;
+    ziroracuni : Array<ZiroRacun>;
+    brojmagacina : number;
+    magacini : Array<Magacin>;
+    brojfiskalnihkasa : number;
+    kase : Array<Kasa>;
+    prvi : boolean;
+    brojdanazaplacanje : number;
+    procenatrabata : number;
+    narucilac : boolean;
+    mojinarucioci : Array<string>;
+    artikli : Array<Artikal>;
+    brojlicnekarte : string;
+    racuni : Array<Racuni>;
+    racunipreduzece:Array<Racuni>;
+    fdd : FormData;
+}

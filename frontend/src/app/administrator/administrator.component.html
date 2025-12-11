@@ -1,0 +1,34 @@
+ADMINISTRATOR
+<br/>
+Pritisni ovde ako zelis da <a routerLink="/promenalozinke">promenis lozinku</a>
+<br/>
+Pritisni ovde ako zelis da <a routerLink="/registerpreduzece">registrujes preduzece</a>
+<br/>
+Pritisni ovde ako zels da <a routerLink="/registerkupac">registrujes kupce</a>
+<br/>
+<br/>
+Izaberi datum: <input type="date" title="mesec(recima) dan, godina" name="datumizvestaja" [(ngModel)]="datumizvestajadate">
+<br/>
+<button (click)="prikazizvestaja()">Lista svih preduzeca za dnevne izvestaje</button>
+<br/>
+<br/>
+<ng-container *ngIf="izvestajbool===true">
+    <table>
+        <tr>
+            <th>Naziv preduzeca</th>
+            <th></th>
+        </tr>
+        <tr *ngFor="let a of allUsers">
+            <td>{{a.naziv}}</td>
+            <td>
+                <button (click)="izracunajdnevniizvestaj(a)">Izracunaj dnevni izvestaj</button>
+            </td>
+        </tr>
+    </table>
+</ng-container>
+<br/>
+<ng-container *ngIf="izrizv === true">
+    <h4>Ukupan iznos: {{iznosukupan}}</h4>
+    <h4>Pdv: {{pdvukupan}}</h4>
+</ng-container>
+<button (click)="odjava()">Odjavi se</button>

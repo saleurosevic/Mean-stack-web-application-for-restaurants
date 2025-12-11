@@ -1,0 +1,22 @@
+<h2>Registracija korisnika</h2>
+<table>
+    <tr>
+        Korisnicko ime: <input type="text" name="username" [(ngModel)]="username">
+    </tr>
+    <tr>
+        Lozinka: <input type="text" name="password" [(ngModel)]="password">
+    </tr>
+    <tr>
+        Ime i prezime: <input type="text" name="imeprezime" [(ngModel)]="imeprezime">
+    </tr>
+    <tr>
+        Broj telefona: <input type="text" name="brojtelefona" [(ngModel)]="brojtelefona">
+    </tr>
+    <tr>
+        Broj licne karte: <input type="text" name="brojlicnekarte" [(ngModel)]="brojlicnekarte">
+    </tr>
+    <tr>
+        <button (click)="registruj()">Registruj</button>
+    </tr>
+</table>
+{{message}}

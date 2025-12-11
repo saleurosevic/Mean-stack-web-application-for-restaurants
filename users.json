@@ -1,0 +1,1768 @@
+[{
+  "_id": {
+    "$oid": "62c3380ca665af9fffa6d1c7"
+  },
+  "username": "sale",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "racuni": [
+    {}
+  ]
+},{
+  "_id": {
+    "$oid": "62c3380ca665af9fffa6d1c9"
+  },
+  "username": "admin",
+  "password": "Admin12345#",
+  "tip": "admin"
+},{
+  "_id": {
+    "$oid": "62c9d7b671a6054c230674b8"
+  },
+  "username": "kjo",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "kj",
+  "brojtelefona": "kj",
+  "email": "kjo",
+  "naziv": "kj",
+  "adresa": "kj",
+  "pib": 111555999,
+  "mbp": 124,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62c9f04271a6054c2306754a"
+  },
+  "username": "tel",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "tel",
+  "brojtelefona": "tel",
+  "email": "tel",
+  "naziv": "tel",
+  "adresa": "tel",
+  "pib": 123412345,
+  "mbp": 124,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "ugostiteljski objekat",
+  "sifradelatnosti": [
+    "555",
+    "333"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-11",
+      "banka": " b1"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "11",
+      "naziv": "m11"
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62c9f13871a6054c23067558"
+  },
+  "username": "let",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "let",
+  "brojtelefona": "let",
+  "email": "letl",
+  "naziv": "let",
+  "adresa": "let",
+  "pib": 111222333,
+  "mbp": 125,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "333"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-45",
+      "banka": "b1"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "191",
+      "naziv": "m191"
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asf",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": 20,
+  "procenatrabata": 10,
+  "narucilac": true,
+  "mojinarucioci": [],
+  "artikli": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62c9f21971a6054c23067562"
+  },
+  "username": "iu",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "iu",
+  "brojtelefona": "iu",
+  "email": "iu",
+  "naziv": "iu",
+  "adresa": "iu",
+  "pib": 987987987,
+  "mbp": 1245,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "555"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-79",
+      "banka": "b1"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "22",
+      "naziv": "m22"
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asfg",
+      "tip": "kasa3"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62c9fde4461461a73db1b02b"
+  },
+  "username": "clin",
+  "password": "Sale123#",
+  "tip": "preduzece",
+  "imeprezime": "clin",
+  "brojtelefona": "clin",
+  "email": "clin",
+  "naziv": "clin",
+  "adresa": "clin",
+  "pib": 123123456,
+  "mbp": 1246,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "333"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-11",
+      "banka": "banka1"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "123",
+      "naziv": "m123",
+      "artiklimagacin": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60
+        },
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65
+        }
+      ],
+      "trenutnostanje": "polovicno"
+    },
+    {
+      "id": "1234",
+      "naziv": "m1234",
+      "artiklimagacin": [
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar3",
+          "jedinicamere": "gram",
+          "stopaporeza": 10,
+          "proizvodjac": "proizvodjac 3",
+          "tipartikla": "secer",
+          "nabavnacena": 100,
+          "prodajnacena": 120,
+          "minimalnakolicina": 40,
+          "maximalnakolicina": 60
+        },
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar4",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 4",
+          "tipartikla": "sok",
+          "nabavnacena": 100,
+          "prodajnacena": 150,
+          "minimalnakolicina": 80,
+          "maximalnakolicina": 100
+        }
+      ],
+      "trenutnostanje": "polovicno"
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [
+    "kkp",
+    "kkp",
+    "kkp",
+    "let",
+    "mojnar"
+  ],
+  "artikli": [
+    [
+      {
+        "sifraartikla": "aaaaaaaaaaaaaa",
+        "nazivartikla": "cokolada",
+        "jedinicamere": "gram",
+        "stopaporeza": 20,
+        "proizvodjac": "milka",
+        "tipartikla": null,
+        "kategorija": "hrana",
+        "magacin": "m1",
+        "prodajnacena": 100
+      }
+    ],
+    [
+      {
+        "sifraartikla": "asd",
+        "nazivartikla": "af",
+        "jedinicamere": "asadgf",
+        "stopaporeza": 10,
+        "proizvodjac": "afg",
+        "tipartikla": null,
+        "kategorija": "pice",
+        "magacin": "m2",
+        "prodajnacena": 200
+      }
+    ],
+    [
+      {
+        "sifraartikla": "asd",
+        "nazivartikla": "asdd",
+        "jedinicamere": "asdd",
+        "stopaporeza": 12,
+        "proizvodjac": "asdd",
+        "tipartikla": null,
+        "kategorija": "pice",
+        "magacin": "m7",
+        "prodajnacena": 170
+      }
+    ],
+    [
+      {
+        "sifraartikla": "s",
+        "nazivartikla": "s",
+        "jedinicamere": "s",
+        "stopaporeza": 10,
+        "proizvodjac": "s",
+        "tipartikla": null,
+        "kategorija": "hrana",
+        "magacin": "m8",
+        "prodajnacena": 100
+      }
+    ],
+    [
+      {
+        "sifraartikla": "a",
+        "nazivartikla": "a",
+        "jedinicamere": "a",
+        "stopaporeza": 1,
+        "proizvodjac": "a",
+        "tipartikla": null,
+        "kategorija": null,
+        "magacin": "m9",
+        "prodajnacena": 120
+      }
+    ],
+    [
+      {
+        "sifraartikla": "d",
+        "nazivartikla": "d",
+        "jedinicamere": "d",
+        "stopaporeza": 1,
+        "proizvodjac": "d",
+        "tipartikla": null,
+        "kategorija": "slatkis",
+        "magacin": "m10",
+        "prodajnacena": 330
+      }
+    ],
+    [
+      {
+        "sifraartikla": "s",
+        "nazivartikla": "qwer",
+        "jedinicamere": "asd",
+        "stopaporeza": 12,
+        "proizvodjac": "asff",
+        "tipartikla": null,
+        "kategorija": "hrana",
+        "magacin": "m11",
+        "prodajnacena": 250
+      }
+    ],
+    [
+      {
+        "sifraartikla": "casa",
+        "nazivartikla": "casa",
+        "jedinicamere": "gram",
+        "stopaporeza": 10,
+        "proizvodjac": "asd",
+        "tipartikla": null,
+        "kategorija": null,
+        "magacin": "m13",
+        "prodajnacena": 500
+      }
+    ],
+    [
+      {
+        "sifraartikla": "qwerty",
+        "nazivartikla": "rosa",
+        "jedinicamere": "litar",
+        "stopaporeza": 10,
+        "proizvodjac": "rosa",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 550,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": "m14"
+      }
+    ],
+    [
+      {
+        "sifraartikla": "bravosok123",
+        "nazivartikla": "bravo sok",
+        "jedinicamere": "litar",
+        "stopaporeza": 20,
+        "proizvodjac": "rauch",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 200,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": "m15"
+      }
+    ],
+    [
+      {
+        "sifraartikla": "yas",
+        "nazivartikla": "yas",
+        "jedinicamere": "kilogram",
+        "stopaporeza": 20,
+        "proizvodjac": "lol",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 100,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": "m16"
+      }
+    ],
+    [
+      {
+        "sifraartikla": "fanta",
+        "nazivartikla": "fanta",
+        "jedinicamere": "litar",
+        "stopaporeza": 20,
+        "proizvodjac": "kokakola",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 100,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": "sok",
+        "magacin": "m17",
+        "kolicina": null
+      }
+    ],
+    [
+      {
+        "sifraartikla": "sveps",
+        "nazivartikla": "sveps",
+        "jedinicamere": "litar",
+        "stopaporeza": 10,
+        "proizvodjac": "kokakola",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 200,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": "m18",
+        "kolicina": null
+      },
+      {
+        "sifraartikla": "sveps",
+        "nazivartikla": "sveps",
+        "jedinicamere": "litar",
+        "stopaporeza": 10,
+        "proizvodjac": "kokakola",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": null,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": null,
+        "kolicina": null
+      }
+    ],
+    [
+      {
+        "sifraartikla": "joy",
+        "nazivartikla": "joy",
+        "jedinicamere": "litar",
+        "stopaporeza": 20,
+        "proizvodjac": "kokakola",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 300,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": "m20",
+        "kolicina": null
+      }
+    ],
+    [
+      {
+        "sifraartikla": "joy2",
+        "nazivartikla": "joy2",
+        "jedinicamere": "litar",
+        "stopaporeza": 20,
+        "proizvodjac": "kokakola",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 250,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": "sok",
+        "magacin": "m21",
+        "kolicina": null
+      }
+    ],
+    [
+      {
+        "sifraartikla": "artikal",
+        "nazivartikla": "artikal",
+        "jedinicamere": "10",
+        "stopaporeza": 20,
+        "proizvodjac": "proizvodjac",
+        "tipartikla": null,
+        "nabavnacena": null,
+        "prodajnacena": 100,
+        "minimalnakolicina": null,
+        "maximalnakolicina": null,
+        "kategorija": null,
+        "magacin": "m22",
+        "kolicina": null
+      }
+    ]
+  ],
+  "__v": 0,
+  "racunipreduzece": [
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "clin",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657800472803"
+      }
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "62ca16fad0631fb1fffc157a"
+  },
+  "username": "kesa",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "kes",
+  "brojtelefona": "kesa",
+  "email": "kes",
+  "naziv": "kes",
+  "adresa": "kesa",
+  "pib": 123123123,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "ugostiteljski objekat",
+  "sifradelatnosti": [
+    "555"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-11",
+      "banka": "banka"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "18",
+      "naziv": "m18",
+      "artiklimagacin": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60
+        },
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65
+        }
+      ],
+      "trenutnostanje": "polovicno"
+    },
+    {
+      "id": "12345",
+      "naziv": "m1234",
+      "artiklimagacin": [
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar3",
+          "jedinicamere": "gram",
+          "stopaporeza": 10,
+          "proizvodjac": "proizvodjac 3",
+          "tipartikla": "secer",
+          "nabavnacena": 100,
+          "prodajnacena": 120,
+          "minimalnakolicina": 40,
+          "maximalnakolicina": 60
+        },
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar4",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 4",
+          "tipartikla": "sok",
+          "nabavnacena": 100,
+          "prodajnacena": 150,
+          "minimalnakolicina": 80,
+          "maximalnakolicina": 100
+        }
+      ],
+      "trenutnostanje": "polovicno"
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [
+    [
+      {
+        "sifraartikla": "asd",
+        "nazivartikla": "ad",
+        "jedinicamere": "ad",
+        "stopaporeza": 10,
+        "proizvodjac": "asd",
+        "tipartikla": "hrana",
+        "magacin": "m55",
+        "prodajnacena": 100
+      }
+    ],
+    [
+      {
+        "sifraartikla": "asdd",
+        "nazivartikla": "asd",
+        "jedinicamere": "asd",
+        "stopaporeza": 12,
+        "proizvodjac": "asd",
+        "tipartikla": "hrana",
+        "magacin": "m56",
+        "prodajnacena": 200
+      }
+    ]
+  ],
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cb0f831960c133f5902772"
+  },
+  "username": "sale55",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "Aleksandar Urosevic",
+  "brojtelefona": "123456",
+  "email": "sale@gmail.com",
+  "naziv": "koka kola",
+  "adresa": "vojvode stepe 32",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "555"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-12",
+      "banka": "banka1"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "123",
+      "naziv": "m123",
+      "artiklimagacin": null,
+      "trenutnostanje": null
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "beograd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cb13bb19189364ea1d38e6"
+  },
+  "username": "sale555",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "Aleksandar Urosevic",
+  "brojtelefona": "123456",
+  "email": "sale@gmail.com",
+  "naziv": "koka kola",
+  "adresa": "vojvode stepe 32",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "555"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-12",
+      "banka": "banka1"
+    }
+  ],
+  "brojmagacina": 1,
+  "magacini": [
+    {
+      "id": "123",
+      "naziv": "m123",
+      "artiklimagacin": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60
+        },
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65
+        }
+      ],
+      "trenutnostanje": "polovicno"
+    },
+    {
+      "id": "1234",
+      "naziv": "m1234",
+      "artiklimagacin": [
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar3",
+          "jedinicamere": "gram",
+          "stopaporeza": 10,
+          "proizvodjac": "proizvodjac 3",
+          "tipartikla": "secer",
+          "nabavnacena": 100,
+          "prodajnacena": 120,
+          "minimalnakolicina": 40,
+          "maximalnakolicina": 60
+        },
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar4",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 4",
+          "tipartikla": "sok",
+          "nabavnacena": 100,
+          "prodajnacena": 150,
+          "minimalnakolicina": 80,
+          "maximalnakolicina": 100
+        }
+      ],
+      "trenutnostanje": "polovicno"
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "beograd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [
+    "novopreduzece"
+  ],
+  "artikli": [],
+  "racuni": null,
+  "racunipreduzece": [
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657757227191"
+      }
+    },
+    {
+      "iznos": 3500,
+      "pdv": 500,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657757227191"
+      }
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "62cda3c496116fc572da5645"
+  },
+  "username": "flasa",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "flasa",
+  "brojtelefona": "asdf",
+  "email": "FDAS",
+  "naziv": "af",
+  "adresa": "asf",
+  "pib": 111222333,
+  "mbp": 12344,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdc4779a5ca612bc646c9c"
+  },
+  "username": "kkp",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "kkp",
+  "brojtelefona": "kkp",
+  "email": "kkp",
+  "naziv": "kkp",
+  "adresa": "kkp",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": 20,
+  "procenatrabata": 10,
+  "narucilac": true,
+  "mojinarucioci": null,
+  "artikli": null,
+  "racuni": [],
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdc5429a5ca612bc646cab"
+  },
+  "username": "sale123",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "imeprezime": "sale",
+  "brojtelefona": "123456",
+  "sifradelatnosti": [],
+  "ziroracuni": [],
+  "magacini": [],
+  "kase": [],
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdc650508be5e47f295dd3"
+  },
+  "username": "par",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "imeprezime": "par",
+  "brojtelefona": "124561",
+  "sifradelatnosti": [],
+  "ziroracuni": [],
+  "magacini": [],
+  "kase": [],
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "brojlicnekarte": "1241",
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdc79048e27c604e3d4f87"
+  },
+  "username": "joy",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "imeprezime": "joy",
+  "brojtelefona": "12345",
+  "sifradelatnosti": [],
+  "ziroracuni": [],
+  "magacini": [],
+  "kase": [],
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "brojlicnekarte": "123",
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdc7c848e27c604e3d4f8a"
+  },
+  "username": "nestea",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "nestea",
+  "brojtelefona": "123",
+  "email": "nestea",
+  "naziv": "nestea",
+  "adresa": "nestea",
+  "pib": 123123123,
+  "mbp": 122,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdc7fd48e27c604e3d4f8d"
+  },
+  "username": "prolom",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "imeprezime": "prolom",
+  "brojtelefona": "12345",
+  "sifradelatnosti": [],
+  "ziroracuni": [],
+  "magacini": [],
+  "kase": [],
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "brojlicnekarte": "123",
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cdd99048e27c604e3d4f9a"
+  },
+  "username": "novo123",
+  "password": "Sale123#",
+  "tip": "preduzece",
+  "imeprezime": "novo",
+  "brojtelefona": "novo",
+  "email": "novo",
+  "naziv": "novo",
+  "adresa": "novo",
+  "pib": 111111111,
+  "mbp": 111,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "555",
+    "333"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "111-111222333444-11",
+      "banka": "banka1"
+    }
+  ],
+  "brojmagacina": 2,
+  "magacini": [
+    {
+      "id": "10",
+      "naziv": "magacin10",
+      "artiklimagacin": null,
+      "trenutnostanje": null
+    },
+    {
+      "id": "20",
+      "naziv": " magacin20",
+      "artiklimagacin": null,
+      "trenutnostanje": null
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cddb1a48e27c604e3d4fa4"
+  },
+  "username": "novo2",
+  "password": "Sale123#",
+  "tip": "preduzece",
+  "imeprezime": "novo2",
+  "brojtelefona": "novo2",
+  "email": "novo2",
+  "naziv": "novo2",
+  "adresa": "novo2",
+  "pib": 123123123,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": false,
+  "kategorijapreduzeca": "prodavnica",
+  "sifradelatnosti": [
+    "222"
+  ],
+  "pdv": true,
+  "ziroracuni": [
+    {
+      "brojracuna": "123-123123123123-12",
+      "banka": "banka123"
+    }
+  ],
+  "brojmagacina": 2,
+  "magacini": [
+    {
+      "id": "30",
+      "naziv": "magacin30",
+      "artiklimagacin": null,
+      "trenutnostanje": null
+    },
+    {
+      "id": "40",
+      "naziv": "magacin40",
+      "artiklimagacin": null,
+      "trenutnostanje": null
+    }
+  ],
+  "brojfiskalnihkasa": 1,
+  "kase": [
+    {
+      "lokacija": "asd",
+      "tip": "kasa2"
+    }
+  ],
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ce196b59a354a48788ac56"
+  },
+  "username": "rosa",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "rosa",
+  "brojtelefona": "rosa",
+  "email": "ros",
+  "naziv": "rosa",
+  "adresa": "rosa",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ce19e4b870d77ac9937c84"
+  },
+  "username": "asd",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "asd",
+  "brojtelefona": "asd",
+  "email": "asd",
+  "naziv": "asd",
+  "adresa": "asd",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62ce1a7a7f65f6588172273c"
+  },
+  "username": "asdd",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "asdd",
+  "brojtelefona": "ads",
+  "email": "das",
+  "naziv": "asd",
+  "adresa": "asd",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cef238f9e40161f6fcf4ee"
+  },
+  "username": "sale_urosevic",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "imeprezime": "Aleksandar",
+  "brojtelefona": "123456",
+  "sifradelatnosti": [],
+  "ziroracuni": [],
+  "magacini": [],
+  "kase": [],
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "brojlicnekarte": "555",
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cef35ef9e40161f6fcf50d"
+  },
+  "username": "kupac1",
+  "password": "Sale12345#",
+  "tip": "kupac",
+  "imeprezime": "kupac",
+  "brojtelefona": "kupac",
+  "sifradelatnosti": [],
+  "ziroracuni": [],
+  "magacini": [],
+  "kase": [],
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": [
+    {
+      "iznos": 1750,
+      "pdv": 350,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65,
+          "kolicina": 5
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657729912713"
+      }
+    },
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657736958412"
+      }
+    },
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657737709923"
+      }
+    },
+    {
+      "iznos": 3500,
+      "pdv": 700,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657737812461"
+      }
+    },
+    {
+      "iznos": 1750,
+      "pdv": 350,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65,
+          "kolicina": 5
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657744130119"
+      }
+    },
+    {
+      "iznos": 4000,
+      "pdv": 800,
+      "nazivpreduzeca": "kes",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        },
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar4",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 4",
+          "tipartikla": "sok",
+          "nabavnacena": 100,
+          "prodajnacena": 150,
+          "minimalnakolicina": 80,
+          "maximalnakolicina": 100,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657749115109"
+      }
+    },
+    {
+      "iznos": 3500,
+      "pdv": 700,
+      "nazivpreduzeca": "kes",
+      "artikli": [
+        {
+          "sifraartikla": "ar2",
+          "nazivartikla": "ar2",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 2",
+          "tipartikla": "mleko",
+          "nabavnacena": 300,
+          "prodajnacena": 350,
+          "minimalnakolicina": 55,
+          "maximalnakolicina": 65,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657749111163"
+      }
+    },
+    {
+      "iznos": 3250,
+      "pdv": 650,
+      "nazivpreduzeca": "kes",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        },
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar4",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 4",
+          "tipartikla": "sok",
+          "nabavnacena": 100,
+          "prodajnacena": 150,
+          "minimalnakolicina": 80,
+          "maximalnakolicina": 100,
+          "kolicina": 5
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657749286176"
+      }
+    },
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657757172305"
+      }
+    },
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657757227191"
+      }
+    },
+    {
+      "iznos": 2500,
+      "pdv": 500,
+      "nazivpreduzeca": "clin",
+      "artikli": [
+        {
+          "sifraartikla": "ar1",
+          "nazivartikla": "ar1",
+          "jedinicamere": "gram",
+          "stopaporeza": 20,
+          "proizvodjac": "proizvodjac 1",
+          "tipartikla": "cokolada",
+          "nabavnacena": 200,
+          "prodajnacena": 250,
+          "minimalnakolicina": 50,
+          "maximalnakolicina": 60,
+          "kolicina": 10
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657800472803"
+      }
+    }
+  ],
+  "brojlicnekarte": "000",
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf12904d7f1a0f66c7ca77"
+  },
+  "username": "novopreduzece",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "novopreduzece",
+  "brojtelefona": "asd",
+  "email": "novopreduzece",
+  "naziv": "asd",
+  "adresa": "ads",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": 20,
+  "procenatrabata": 10,
+  "narucilac": true,
+  "mojinarucioci": null,
+  "artikli": null,
+  "racuni": [
+    {
+      "iznos": 1800,
+      "pdv": 180,
+      "nazivpreduzeca": "koka kola",
+      "artikli": [
+        {
+          "sifraartikla": "ar3",
+          "nazivartikla": "ar3",
+          "jedinicamere": "gram",
+          "stopaporeza": 10,
+          "proizvodjac": "proizvodjac 3",
+          "tipartikla": "secer",
+          "nabavnacena": 100,
+          "prodajnacena": 120,
+          "minimalnakolicina": 40,
+          "maximalnakolicina": 60,
+          "kolicina": 15
+        }
+      ],
+      "datum": {
+        "$numberLong": "1657738487459"
+      }
+    }
+  ],
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf5c7b1e2d3ccaee0f2f28"
+  },
+  "username": "novopred",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "novopred",
+  "brojtelefona": "novopred",
+  "email": "novopred",
+  "naziv": "novopred",
+  "adresa": "novopred",
+  "pib": 111222333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62cf5cb85561f2a57f2838ee"
+  },
+  "username": "novopreduz",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "novopreduz",
+  "brojtelefona": "novopreduz",
+  "email": "novopreduz",
+  "naziv": "novopreduz",
+  "adresa": "novopreduz",
+  "pib": 111232333,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": null,
+  "procenatrabata": null,
+  "narucilac": false,
+  "mojinarucioci": [],
+  "artikli": [],
+  "racuni": null,
+  "racunipreduzece": [],
+  "__v": 0
+},{
+  "_id": {
+    "$oid": "62d0063d6652f8baa45368d3"
+  },
+  "username": "mojnar",
+  "password": "Sale12345#",
+  "tip": "preduzece",
+  "imeprezime": "mojnar",
+  "brojtelefona": "mojnar",
+  "email": "mojnar",
+  "naziv": "mojnar",
+  "adresa": "mojnar",
+  "pib": 123456789,
+  "mbp": 123,
+  "proveren": false,
+  "status": null,
+  "prvi": true,
+  "kategorijapreduzeca": null,
+  "sifradelatnosti": null,
+  "pdv": null,
+  "ziroracuni": null,
+  "brojmagacina": null,
+  "magacini": null,
+  "brojfiskalnihkasa": null,
+  "kase": null,
+  "brojdanazaplacanje": 20,
+  "procenatrabata": 10,
+  "narucilac": true,
+  "mojinarucioci": null,
+  "artikli": null,
+  "racuni": [],
+  "racunipreduzece": [],
+  "__v": 0
+}]
